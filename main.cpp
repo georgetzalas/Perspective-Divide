@@ -1,8 +1,8 @@
-#include <iostream>
 #include <array>
 #include "mmath.hpp"
 #include "renderer.hpp"
 #include "types.hpp"
+
 
 int main()
 {
@@ -23,8 +23,7 @@ int main()
 
     Renderer renderer(buffer);
     renderer.ClearBuffer((Color){.r = 255, .g = 0, .b = 0});
-
-
+    renderer.RenderToImage("image.ppm");
 
     return 0;
 }

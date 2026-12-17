@@ -2,6 +2,8 @@
 
 #include <string>
 #include <array>
+#include <fstream>
+#include <iostream>
 #include "mmath.hpp"
 #include "types.hpp"
 
