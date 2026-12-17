@@ -29,7 +29,5 @@ int main()
     }
     renderer.RenderToImage("image.ppm");
 
-    Vector2<float> v2;
-
     return 0;
 }

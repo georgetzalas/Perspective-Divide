@@ -32,8 +32,7 @@ Vector2<float> Renderer::PerspectiveDivide(Vector3<float> point)
 Vector2<int> Renderer::CanvasToScreen(Vector2<float> point)
 {
     Vector2<float> normalizedPoint;
-    normalizedPoint.x = (point.x + 1.0f) / 2.0f;
-    normalizedPoint.y = (point.y + 1.0f) / 2.0f;
+    normalizedPoint = (point + 1.0f) / 2.0f;
 
     Vector2<int> screenPoint;
     screenPoint.x = floor(normalizedPoint.x * WIDTH);
