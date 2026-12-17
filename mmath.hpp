@@ -9,6 +9,8 @@ public:
     {
     }
 
+    Vector2() = default;
+
     ~Vector2(){}
 
     Vector2 operator+(const Vector2& other) const
@@ -44,21 +46,23 @@ public:
     {
     }
 
+    Vector3() = default;
+
     ~Vector3(){}
 
     Vector3 operator+(const Vector3& other) const
     {
-        return Vector2(x + other.x, y + other.y, z + other.z);
+        return Vector3(x + other.x, y + other.y, z + other.z);
     }
 
     Vector3 operator-(const Vector3& other) const
     {
-        return Vector2(x - other.x, y - other.y, z - other.z);
+        return Vector3(x - other.x, y - other.y, z - other.z);
     }
 
     Vector3 operator*(const Vector3& other) const
     {
-        return Vector2(x * other.x, y * other.y, z * other.z);
+        return Vector3(x * other.x, y * other.y, z * other.z);
     }
 
     Vector3 operator/(const Vector3& other) const

@@ -3,6 +3,7 @@
 #include <string>
 #include <array>
 #include <fstream>
+#include <cmath>
 #include <iostream>
 #include "mmath.hpp"
 #include "types.hpp"
@@ -20,5 +21,7 @@ public:
 private:
     Vector2<float> PerspectiveDivide(Vector3<float> point);
     Vector2<int> CanvasToScreen(Vector2<float> point);
+
+private:
     std::array<Color, WIDTH*HEIGHT>& buffer;
 };
