@@ -7,7 +7,7 @@ int main()
 {
     std::array<Color, WIDTH*HEIGHT> buffer; 
 
-    std::array<Vector3<float>, 8> points = 
+    /*std::array<Vector3<float>, 8> points = 
     {
         Vector3<float>( 0.5f, -0.5f, -2.0f),
         Vector3<float>(-0.5f, -0.5f, -2.0f),
@@ -18,7 +18,16 @@ int main()
         Vector3<float>(-0.5f, -0.5f, -4.0f),
         Vector3<float>( 0.5f,  0.5f, -4.0f),
         Vector3<float>(-0.5f,  0.5f, -4.0f)
+    };*/
+
+    std::array<Vector3<float>, 3> points =
+    {
+        Vector3<float>(-0.3, 0.0f, -1.3),
+        Vector3<float>( 0.3, 0.0f, -1.3),
+        Vector3<float>(-0.3, 0.0f, -1.6),
     };
+
+
 
     Renderer renderer(buffer);
     renderer.ClearBuffer((Color){.r = 0, .g = 0, .b = 0});
