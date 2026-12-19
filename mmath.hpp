@@ -15,12 +15,12 @@ public:
 
     ~Vector2(){}
     
-    float length()
+    float length() const
     {
         return sqrt(x * x + y * y);
     }
 
-    Vector2 normalize()
+    Vector2 normalize() const
     {
         float len = length();
         if(len > 0)
@@ -28,6 +28,11 @@ public:
             float inverseLen = 1.0f / len;
             return Vector2(x * inverseLen, y * inverseLen);
         }
+    }
+
+    float cross(const Vector2& other) const
+    {
+        return x * other.y - y * other.x;
     }
 
     Vector2 operator+(const Vector2& other) const
@@ -87,12 +92,12 @@ public:
 
     ~Vector3(){}
 
-    float length()
+    float length() const
     {
         return sqrt(x * x + y * y, z * z);
     }
 
-    Vector3 normalize()
+    Vector3 normalize() const
     {
         float len = length();
         if(len > 0)
@@ -100,6 +105,11 @@ public:
             float inverseLen = 1.0f / len;
             return Vector3(x * inverseLen, y * inverseLen, z * inverseLen);
         }
+    }
+
+    Vector3 cross(const Vector3& other) const
+    {
+        return Vector3(y * other.z - z * other.y, z * other.x - x * other.z, x * other.y - y * other.x);
     }
 
     Vector3 operator+(const Vector3& other) const
